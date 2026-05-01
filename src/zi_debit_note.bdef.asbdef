@@ -1,0 +1,24 @@
+managed implementation in class zbp_i_debit_note unique;
+strict ( 2 );
+
+define behavior for ZI_DEBIT_NOTE alias zi_debit_note_p
+with unmanaged save
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+
+  field ( readonly ) SupplierInvoice;
+
+  create;
+  update;
+  delete;
+
+  action ( features : instance ) ZPRINT result [1] $self;
+  mapping for zmm_debit_note
+    {
+      SupplierInvoice = invno;
+      base64          = base64_3;
+    }
+
+}

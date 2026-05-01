@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Debit Note"
+  },
+  "ui5AppDetails": {
+    "appId": "zidebitnote2"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_AA079AE7BACD7F9AA27BDF35BCEFB6BD85FF6476_TM",
+    "semanticObject": "zi_debit_note2",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_AA079AE7BACD7F9AA27BDF35BCEFB6BD85FF6476_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Debit Note"
+      }
+    }
+  ]
+}

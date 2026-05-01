@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition Debit Note'
+define service ZZSD_DEBIT_NOTE {
+  expose zc_debit_note1;
+}

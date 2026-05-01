@@ -1,0 +1,51 @@
+@Metadata.layer: #CORE
+@UI:{
+    headerInfo:{
+    typeName: 'Debit Note Print',
+    typeNamePlural: 'Debit Note Print' },
+//        presentationVariant: [{ sortOrder: [{ by: 'SupplierInvoice', direction: #DESC }] }]
+        presentationVariant: [{ sortOrder: [{ by: 'SupplierInvoice', direction: #DESC }] }]
+    }
+
+annotate entity zc_debit_note1 with 
+{
+  @UI.facet: [
+
+    {
+      id : 'Header',
+      purpose: #STANDARD,
+      type: #IDENTIFICATION_REFERENCE,
+      label: 'Debit Note Print',
+      position: 10
+   }
+
+  ]
+
+  @UI: { lineItem:[{ position: 10 }, { type: #FOR_ACTION , dataAction: 'ZPRINT', label: 'Generate Print'}],
+  identification: [{ position: 10 }],
+  selectionField: [{ position: 10 }] }
+  SupplierInvoice;
+  @UI: { lineItem:[{ position: 20 }],
+  identification: [{ position: 20 }],
+  selectionField: [{ position: 20 }] }
+  postingdate;
+  @UI: { lineItem:[{ position: 30 }],
+  identification: [{ position: 30 }],
+  selectionField: [{ position: 30 }] }
+  supplierinvoiceidbyinvcgparty;
+  @UI: { lineItem:[{ position: 40 }],
+  identification: [{ position: 40 }],
+  selectionField: [{ position: 40 }] }
+  invoicingparty;
+  @UI: { lineItem:[{ position: 50 }],
+  identification: [{ position: 50 }],
+  selectionField: [{ position: 50 }] }
+  fiscalyear;
+  @UI: { lineItem:[{ position: 60 }],
+  identification: [{ position: 60 }],
+  selectionField: [{ position: 60 }] }
+  companycode;
+    
+  @UI.hidden: true
+  base64;
+}

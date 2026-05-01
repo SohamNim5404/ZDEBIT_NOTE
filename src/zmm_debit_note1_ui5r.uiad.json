@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Debit Note Print",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Debit Note Print"
+  },
+  "ui5AppDetails": {
+    "appId": "zmmdebitnote1"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_C326C63C8B525CC0613692D576648F2A368DA837_TM",
+    "semanticObject": "zso_debit_note1",
+    "action": "Print",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_C326C63C8B525CC0613692D576648F2A368DA837_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Debit Note Print"
+      }
+    }
+  ]
+}
